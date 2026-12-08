@@ -1,0 +1,21 @@
+{
+  "name": "workhorse-content-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "build:self-hosted": "node scripts/build-self-hosted.mjs",
+    "deploy": "sanity deploy",
+    "import:legacy": "node scripts/import-legacy-content.mjs"
+  },
+  "dependencies": {
+    "@sanity/cli": "^8.33.0",
+    "@sanity/client": "^8.17.0",
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
+    "sanity": "^6.24.0",
+    "styled-components": "^6.1.15"
+  }
+}
