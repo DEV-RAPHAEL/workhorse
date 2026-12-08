@@ -1,0 +1,16 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+studio/.env
+studio/.env.*
+!studio/.env.example
+
+# Installed dependencies and generated Sanity Studio build
+**/node_modules/
+studio/dist/
+studio/.sanity/
+
+# Local backups and deployment archive
+index.html.bak
+workhorsetechltd-cpanel-upload.zip
